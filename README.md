@@ -10,8 +10,6 @@ The project explores in-pipe methods for detecting and locating leaks in water p
 pressure measurement with a balloon isolation module, vibration (accelerometer) sensing,
 and thermal (IR) imaging. The repository is organised by sensing method.
 
-![Repository structure](docs/repository_structure.png)
-
 ## Repository structure
 
 ```
